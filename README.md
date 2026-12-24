@@ -1,5 +1,7 @@
 # United AI Agent
 
+[![CodeQL](https://github.com/tahadeab/ai-agent/actions/workflows/codeql.yml/badge.svg)](https://github.com/tahadeab/ai-agent/actions/workflows/codeql.yml)
+
 United is a provider-agnostic, tool-capable conversational AI agent built in Python. It provides a clean command-line experience, bounded conversation memory, safe built-in tools, and one configuration surface for many hosted and local model providers.
 
 ## Highlights
