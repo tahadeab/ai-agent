@@ -6,6 +6,8 @@
 
 [![CodeQL](https://github.com/tahadeab/ai-agent/actions/workflows/codeql.yml/badge.svg)](https://github.com/tahadeab/ai-agent/actions/workflows/codeql.yml)
 
+> **In 30 seconds:** a provider-agnostic, tool-calling CLI agent in Python (LiteLLM) — one config works with OpenAI, Anthropic, Gemini, Groq and more, with bounded memory and safe built-in tools. Run the tests without any API key via `pytest`.
+
 United is a provider-agnostic, tool-capable conversational AI agent built in Python. It provides a clean command-line experience, bounded conversation memory, safe built-in tools, and one configuration surface for many hosted and local model providers.
 
 ## Highlights
@@ -21,8 +23,8 @@ Python 3.11 or newer is recommended. A provider API key is required for live con
 ## Quick start
 
 ```bash
-git clone https://github.com/tahadeab/united-AI-agent.git
-cd united-AI-agent
+git clone https://github.com/tahadeab/ai-agent.git
+cd ai-agent
 python -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
